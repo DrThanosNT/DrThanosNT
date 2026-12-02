@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Geist&weight=600&size=22&duration=2500&pause=1200&center=true&vCenter=true&width=700&lines=Athanasios+Ntelekos;Computer+Science+Student;Full-Stack+Developer+%7C+Backend+Engineer;Test+Automation+%7C+Python+%2B+pytest;ICPC+SEERC+2026+Qualifier" />
+  <img src="https://readme-typing-svg.demolab.com?font=Geist&weight=600&size=22&duration=2500&pause=1200&center=true&vCenter=true&width=700&lines=Athanasios+Ntelekos;Computer+Science+Student;Full-Stack+Developer+%7C+Backend+Engineer;Building%2C+Testing+%26+Breaking+Software;ICPC+SEERC+2026+Qualifier" />
 </p>
 
 <p align="center">
@@ -18,9 +18,9 @@
 
 # 👋 About Me
 
-I'm **Athanasios Ntelekos**, a Computer Science student at the **University of Piraeus** who likes building software that is reliable, well-tested and enjoyable to use.
+I'm **Athanasios Ntelekos**, a Computer Science student at the **University of Piraeus** who likes building software that is reliable, well-tested and secure, and finding out how it breaks.
 
-My interests span **backend engineering**, **full-stack web and mobile development**, **test automation**, **algorithms & data structures** and **cybersecurity**. I enjoy turning ideas into polished applications, and I keep sharpening my problem-solving through ICPC programming contests, hackathons and hands-on security labs.
+My interests span **backend engineering**, **full-stack web and mobile development**, **cybersecurity**, **automated testing** and **algorithms & data structures**. I enjoy turning ideas into polished applications, then looking at them the way an attacker would, and I keep sharpening my problem-solving through ICPC programming contests, hackathons and hands-on security labs.
 
 ---
 
@@ -28,9 +28,9 @@ My interests span **backend engineering**, **full-stack web and mobile developme
 
 - 🏆 Qualified through **GRCPC 2026** for **ICPC SEERC 2026** (Thessaloniki, December 2026)
 - 🧪 Maintaining an end-to-end **pytest** suite for **Connected**, run on every push with **GitHub Actions**
-- 🔐 **30 TryHackMe rooms** completed, and counting
-- 📚 Learning **Go**, **Kubernetes** and **Helm**
-- 💼 Looking for a **Working Student / Internship** role in Backend, Full-Stack or Test Automation
+- 🔐 **30 TryHackMe rooms** completed (web app security, Linux & networking, pentesting) and counting
+- 📚 Going deeper into **web application security** and **reverse engineering**
+- 💼 Looking for an **internship or working student** role in **software engineering** or **cybersecurity**
 
 ---
 
@@ -81,6 +81,13 @@ A mobile-first PWA for Magic: The Gathering playgroups: shared-screen life count
 ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+
+### Security
+
+![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=flat-square&logo=burpsuite&logoColor=white)
+![Nmap](https://img.shields.io/badge/Nmap-4682B4?style=flat-square)
+![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white)
+![TryHackMe](https://img.shields.io/badge/TryHackMe-212C42?style=flat-square&logo=tryhackme&logoColor=white)
 
 ### Testing & DevOps
 
